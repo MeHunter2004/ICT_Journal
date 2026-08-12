@@ -28,6 +28,7 @@ python main.py
     ├── main.py              # entry point
     ├── requirements.txt
     ├── README.md
+    ├── icon.ico
     ├── core/
     │   ├── database.py      # engine / session
     │   ├── models.py        # SQLAlchemy models
@@ -35,11 +36,11 @@ python main.py
     │   ├── export.py        # Excel / CSV / JSON export
     │   └── theme.py         # theme + settings persistence
     └── ui/
-    ├── main_window.py   # sidebar + navigation
-    ├── dashboard.py
-    ├── trade_form.py
-    ├── journal_list.py
-    └── widgets.py       # shared UI helpers
+        ├── main_window.py   # sidebar + navigation
+        ├── dashboard.py
+        ├── trade_form.py
+        ├── journal_list.py
+        └── widgets.py       # shared UI helpers
 ```
 
 ## Roadmap
